@@ -1,0 +1,6 @@
+{
+  "name": "أعمالي الرقمية | معرض التطبيقات والمواقع",
+  "description": "معرض أعمال احترافي يضم 7 تطبيقات ومواقع حية في التجارة الإلكترونية، التطبيقات الإسلامية، اللياقة البدنية، الألعاب، والمطاعم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

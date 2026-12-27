@@ -1,5 +1,20 @@
-[# MahmoudiTech Portfolio ]
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-موقع معرض أعمال شخصي ثابت (HTML/CSS) باللغة العربية.
+# Run and deploy your AI Studio app
 
-(http://mahmouditech.is-a.dev/)
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/dfcc2558-9968-4832-8e4c-4b27111a2cf3
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
