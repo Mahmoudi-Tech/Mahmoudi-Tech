@@ -50,11 +50,11 @@ immersive, and well-structured resources for GTA V roleplay servers.
 
 ### FiveM & Frameworks
 
-![FiveM](https://img.shields.io/badge/FiveM-111827?style=for-the-badge&logo=rockstargames&logoColor=FFFFFF)
-![QBCore](https://img.shields.io/badge/QBCore-111827?style=for-the-badge&logoColor=9B5CFF)
-![Qbox](https://img.shields.io/badge/Qbox-111827?style=for-the-badge&logoColor=9B5CFF)
-![ox_lib](https://img.shields.io/badge/ox__lib-111827?style=for-the-badge&logoColor=FFFFFF)
-![ox_inventory](https://img.shields.io/badge/ox__inventory-111827?style=for-the-badge&logoColor=FFFFFF)
+![FiveM](https://img.shields.io/badge/FiveM-111827?style=for-the-badge&logoColor=FFFFFF)
+![QBCore](https://img.shields.io/badge/QBCore-111827?style=for-the-badge&logo=lua&logoColor=9B5CFF)
+![Qbox](https://img.shields.io/badge/Qbox-111827?style=for-the-badge&logo=lua&logoColor=9B5CFF)
+![ox_lib](https://img.shields.io/badge/ox__lib-111827?style=for-the-badge&logo=lua&logoColor=FFFFFF)
+![ox_inventory](https://img.shields.io/badge/ox__inventory-111827?style=for-the-badge&logo=lua&logoColor=FFFFFF)
 
 ### Tools
 
